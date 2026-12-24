@@ -1,0 +1,6 @@
+denial_reason,denied_claims,amount_denied
+Prior authorization missing,190,719059.99
+Coding error,120,452795.92
+Eligibility not verified,114,525675.69
+Not medically necessary,104,479799.98
+Timely filing limit exceeded,75,411980.44

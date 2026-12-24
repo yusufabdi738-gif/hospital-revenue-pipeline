@@ -1,0 +1,5 @@
+clean_payer,total_billed,total_paid,collection_rate_pct
+medicare,16632263.96,5336171.43,32.1
+commercial,9046264.11,4651843.85,51.4
+medicaid,4594244.25,1119327.26,24.4
+self-pay,2611802.17,364156.61,13.9

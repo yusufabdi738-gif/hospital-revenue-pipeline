@@ -1,0 +1,5 @@
+clean_payer,total_claims,denied_claims,denial_rate_pct
+medicaid,1034,151,14.6
+commercial,2089,210,10.1
+medicare,3231,231,7.1
+self-pay,503,11,2.2

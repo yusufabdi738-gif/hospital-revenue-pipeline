@@ -1,0 +1,61 @@
+provider_id,provider_name,department,facility_id,hire_date
+1,Dr. James Jackson,Emergency Medicine,3,2017-02-08
+2,Dr. Rachel Hernandez,Orthopedics,5,2015-10-19
+3,Dr. Ruth Baker,Orthopedics,2,2009-09-19
+4,Dr. Michael Anderson,Orthopedics,2,2024-11-06
+5,Dr. Omar Robinson,Pulmonology,4,2019-05-07
+6,Dr. Fatima Perez,Internal Medicine,4,2012-12-02
+7,Dr. Amara White,Internal Medicine,2,2024-07-10
+8,Dr. Jennifer Davis,Pulmonology,4,2009-05-21
+9,Dr. David Gonzalez,Internal Medicine,1,2017-04-18
+10,Dr. Priya Gonzalez,Internal Medicine,1,2021-03-09
+11,Dr. Ava Hill,Emergency Medicine,5,2024-10-06
+12,Dr. Leah Wilson,Pulmonology,2,2012-11-17
+13,Dr. Mateo Wright,Emergency Medicine,2,2022-11-22
+14,Dr. Mateo Okafor,Emergency Medicine,1,2021-09-06
+15,Dr. Carlos Garcia,Emergency Medicine,2,2008-02-13
+16,Dr. Victor Thomas,Orthopedics,4,2019-04-01
+17,Dr. Sofia Harris,Internal Medicine,3,2018-05-05
+18,Dr. Grace Adams,Emergency Medicine,3,2008-07-26
+19,Dr. Mateo Green,Cardiology,5,2020-07-05
+20,Dr. Liam Wilson,Emergency Medicine,2,2010-03-02
+21,Dr. Mei Brown,Pulmonology,2,2022-12-23
+22,Dr. Carlos Anderson,Internal Medicine,4,2023-12-08
+23,Dr. Kevin Ali,Orthopedics,2,2020-11-13
+24,Dr. Chloe Garcia,Cardiology,5,2024-08-24
+25,Dr. Marcus Chen,Emergency Medicine,1,2011-05-19
+26,Dr. Omar Perez,Internal Medicine,2,2021-01-29
+27,Dr. Ruth Thomas,Emergency Medicine,2,2014-01-23
+28,Dr. Andre Anderson,Emergency Medicine,1,2017-03-28
+29,Dr. Carlos Johnson,Emergency Medicine,3,2017-01-09
+30,Dr. Ethan Gonzalez,General Surgery,1,2019-12-01
+31,Dr. Isaac Lewis,Internal Medicine,4,2013-08-21
+32,Dr. Samuel Scott,Family Medicine,5,2020-08-17
+33,Dr. Patricia Baker,Internal Medicine,1,2011-10-26
+34,Dr. Diego Harris,Orthopedics,6,2023-11-29
+35,Dr. Priya Johnson,Family Medicine,4,2020-11-02
+36,Dr. Fatima Davis,Cardiology,4,2011-11-24
+37,Dr. Amara Davis,Pulmonology,1,2023-10-17
+38,Dr. David Hernandez,Internal Medicine,2,2018-08-21
+39,Dr. Chloe Brown,Orthopedics,5,2019-02-19
+40,Dr. Victor Rivera,Emergency Medicine,1,2019-12-22
+41,Dr. Amara Martinez,Family Medicine,5,2011-10-28
+42,Dr. Patricia Lopez,Cardiology,1,2023-11-17
+43,Dr. Chloe Smith,Family Medicine,4,2013-01-14
+44,Dr. Amara Garcia,Family Medicine,4,2011-10-13
+45,Dr. Marcus Walker,Internal Medicine,4,2024-12-06
+46,Dr. Daniel Harris,Family Medicine,1,2022-05-24
+47,Dr. Omar Rodriguez,Emergency Medicine,4,2013-09-20
+48,Dr. Noah Gonzalez,Emergency Medicine,1,2013-12-29
+49,Dr. Carlos Chen,Cardiology,3,2011-04-28
+50,Dr. Maria Patel,Family Medicine,4,2008-10-27
+51,Dr. Mateo Hill,Family Medicine,1,2019-07-12
+52,Dr. Aisha Anderson,Pulmonology,1,2019-02-26
+53,Dr. Noah Davis,Emergency Medicine,3,2015-03-14
+54,Dr. Hannah Walker,Orthopedics,4,2016-03-29
+55,Dr. Amara Young,Emergency Medicine,2,2017-12-22
+56,Dr. Wei Lewis,Emergency Medicine,5,2019-03-29
+57,Dr. Mateo Lewis,Internal Medicine,4,2015-12-16
+58,Dr. Nicole Lee,Cardiology,2,2021-03-21
+59,Dr. Patricia Okafor,Emergency Medicine,1,2017-11-21
+60,Dr. Chloe Davis,Pulmonology,1,2018-11-25

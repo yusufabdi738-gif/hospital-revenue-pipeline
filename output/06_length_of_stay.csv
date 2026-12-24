@@ -1,0 +1,4 @@
+encounter_type,visits,avg_stay_days
+Inpatient,1170,4.11
+Emergency,1841,0.24
+Outpatient,4003,0.05
